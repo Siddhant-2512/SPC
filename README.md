@@ -1,2 +1,0 @@
-# SPC
-for SPC files
